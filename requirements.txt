@@ -1,0 +1,17 @@
+# Core detection and computer vision
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+
+# MediaPipe for pose and face detection
+mediapipe>=0.10.0
+
+# Numerical and scientific computing
+numpy>=1.24.0
+
+# Optional: For better emotion detection (advanced)
+# tensorflow-lite>=2.12.0  # For lightweight TFLite models
+# PyTorch>=2.0.0  # If using PyTorch models
+
+# Optional: System utilities
+# RPi.GPIO>=0.7.0  # If you want to control GPIO pins
